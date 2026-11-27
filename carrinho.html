@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho | Plush Dreams</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/carrinho.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand brand" href="index.html">
+                Plush Dreams ♡
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <div class="navbar-nav ms-auto align-items-lg-center">
+                    <a class="nav-link" href="index.html">Início</a>
+                    <a class="nav-link" href="produtos.html">Produtos</a>
+                    <a class="nav-link" href="carrinho.html">Carrinho ♡</a>
+                    <a class="nav-link" href="login.html">Minha conta</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container section-space">
+
+        <h1 class="text-center">Meu carrinho ♡</h1>
+        <p class="text-center">Confira seus produtos antes de finalizar.</p>
+
+        <div class="soft-card mt-4">
+            <div class="row align-items-center">
+
+                <div class="col-md-3 text-center">
+                    <img src="imagens/produto1.jpg" alt="Gatinha Marie" class="img-fluid rounded">
+                </div>
+
+                <div class="col-md-5">
+                    <h4>Gatinha Marie</h4>
+                    <p>Tamanho médio - 30 cm</p>
+                    <p class="price">R$ 59,90</p>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="quantidade1" class="form-label">Quantidade:</label>
+                    <input type="number" id="quantidade1" class="form-control" value="1" min="1">
+                </div>
+
+            </div>
+        </div>
+
+        <div class="soft-card mt-4">
+            <div class="row align-items-center">
+
+                <div class="col-md-3 text-center">
+                    <img src="imagens/produto2.jpg" alt="Batman" class="img-fluid rounded">
+                </div>
+
+                <div class="col-md-5">
+                    <h4>Batman</h4>
+                    <p>Tamanho médio - 30 cm</p>
+                    <p class="price">R$ 49,90</p>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="quantidade2" class="form-label">Quantidade:</label>
+                    <input type="number" id="quantidade2" class="form-control" value="1" min="1">
+                </div>
+
+            </div>
+        </div>
+
+        <div class="soft-card mt-4">
+            <h3>Resumo da compra</h3>
+
+            <p>Subtotal: R$ 109,80</p>
+            <p>Entrega: A calcular</p>
+            <hr>
+            <h4 class="price">Total: R$ 109,80</h4>
+
+            <a href="pagamento.html" class="btn btn-plush w-100">Finalizar compra</a>
+            <a href="index.html" class="btn btn-outline-plush w-100 mt-2">Continuar comprando</a>
+        </div>
+
+    </main>
+
+    <footer class="footer text-center">
+        <h4>Plush Dreams ♡</h4>
+        <p>Pequenos abraços, grandes sonhos.</p>
+    </footer>
+
+</body>
+
+</html>
