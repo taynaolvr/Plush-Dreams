@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #fffaf5;
+    color: #795b50;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2, h3, h4, h5 {
+    color: #795b50;
+    font-weight: bold;
+}
+
+p {
+    line-height: 1.7;
+}
+
+.navbar {
+    background-color: #fff1f5;
+    padding: 15px 0;
+    border-bottom: 1px solid #f1d4dd;
+}
+
+.brand {
+    color: #795b50;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.brand:hover {
+    color: #a9657b;
+}
+
+.nav-link {
+    color: #795b50;
+    font-weight: bold;
+    margin-left: 12px;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    color: #d99bad;
+}
+
+.navbar-toggler {
+    border-color: #a9657b;
+}
+
+.section-space {
+    padding-top: 55px;
+    padding-bottom: 60px;
+}
+
+.section-space h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.section-space .text-center p {
+    margin-bottom: 0;
+}
+
+.soft-card {
+    background-color: white;
+    border: 1px solid #f1e4e3;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(121, 91, 80, 0.08);
+}
+
+.soft-card h3,
+.soft-card h4 {
+    margin-bottom: 20px;
+}
+
+.form-label {
+    color: #795b50;
+    font-weight: bold;
+}
+
+.form-control {
+    border: 1px solid #e8cbd4;
+    border-radius: 10px;
+    padding: 12px;
+    color: #795b50;
+    background-color: #fffaf5;
+}
+
+.form-control:focus {
+    border-color: #d99bad;
+    box-shadow: 0 0 5px #f7dce5;
+}
+
+.form-control::placeholder {
+    color: #b99b9b;
+}
+
+.btn-plush {
+    background-color: #a9657b;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-plush:hover {
+    background-color: #795b50;
+    color: white;
+}
+
+.btn-outline-plush {
+    background-color: transparent;
+    color: #a9657b;
+    border: 1px solid #a9657b;
+    border-radius: 25px;
+    padding: 12px 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-outline-plush:hover {
+    background-color: #fff1f5;
+    color: #795b50;
+    border-color: #795b50;
+}
+
+.footer {
+    background-color: #795b50;
+    color: white;
+    padding: 30px 15px;
+}
+
+.footer p {
+    margin-bottom: 0;
+}
